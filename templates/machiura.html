@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="{{ url_for('static', filename='index_style.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='manichiura_style.css') }}">
+</head>
+
+<body>
+	<div id="ct-loadding" class="ct-loader style1" style="display: inline-block;">
+		<div class="loading-default"></div>
+	</div>
+	<div class="home_bar">
+		<img class="menu_icon" src="{{url_for('static',filename='img/ap.png')}}">
+	</div>
+	</div>
+	<div>
+	</div>
+	<div id="menu" class="meniu">
+		<button class="selectie">Programari</button>
+		<button class="selectie">Galerie</button>
+		<button class="selectie">Recenzii</button>
+		<button class="selectie">Contact</button>
+	</div>
+	<button class="suport">
+	</button>
+	<div class="box">
+		<h1>
+			Manichiura
+		</h1>
+	</div>
+	<div class="des">
+		<h1>💅 Manichiură:</h1>
+		<h3> • Unghiile tale pot fi doar îngrijite periodic ✨, dar să nu uităm că ele pot fi și înfrumusețate pentru
+			a-ți
+			contura și mai bine un anumit look! 💖👠
+			<br>
+			• Noi te putem ajuta în ambele cazuri cu specialistele noastre în manichiură 🎨✨ care îți vor sta la
+			dispoziție pentru a realiza acest lucru!
+			<br>
+			• De la curățare perfectă 🧼 la design-uri spectaculoase 🌟<br> – tu alegi, noi creăm! 💫
+		</h3>
+	</div>
+</body>
+<script src="{{url_for('static',filename='js/index.js')}}">
+</script>
+
+</html>

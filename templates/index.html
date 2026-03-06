@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="{{ url_for('static', filename='index_style.css') }}">
+</head>
+
+<body>
+	<div id="ct-loadding" class="ct-loader style1" style="display: inline-block;">
+		<div class="loading-default"></div>
+	</div>
+	<div class="home_bar">
+		<img class="menu_icon" src="{{url_for('static',filename='img/ap.png')}}">
+	</div>
+	</div>
+	<div>
+	</div>
+	<div id="menu" class="meniu">
+		<button class="selectie">Programari</button>
+		<button class="selectie">Galerie</button>
+		<button onclick="window.location.href = '/recenzii';" class="selectie">Recenzii</button>
+		<button class="selectie">Contact</button>
+		<div class="maps"><iframe
+				src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3416.802435043669!2d21.200127676877806!3d45.717590071079236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47455daefdfdf663%3A0x93dcc67ae5dba6b5!2sArtistry%20Salon!5e1!3m2!1sro!2sro!4v1772047786251!5m2!1sro!2sro"
+				width="600" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+				referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+
+	</div>
+	<button class="suport">
+	</button>
+	<div id="next_video"></div>
+	<div id="back_video"></div>
+	<div class="video">
+		<video id="clip" autoplay loop muted playsinline preload="metadata" playsinline width="100%">
+			<source src=" {{url_for('static',filename='/vidoe/fon0.mp4' )}}" type="video/mp4">
+		</video>
+	</div>
+	<div class="servicii">
+		<div class="alegere" onclick="window.location.href = '/manichiura';" id="manichiura">
+			<img class="dom_icon" id="al1_img" src="{{url_for('static',filename='img/manichiura.png')}}">
+			<h2>Manichiura</h2>
+			<p>Detaliile fac diferența. Unghiile tale știu asta</p>
+		</div>
+		<div class="alegere" id="makeup">
+			<img class="dom_icon" src="{{url_for('static',filename='img/makeup.png')}}">
+			<h2>Makeup</h2>
+			<p>Machiajul e arta. Tu ești pânza!</p>
+		</div>
+		<div class="alegere" id="cosmetica">
+			<img class="dom_icon" id="al2_img" src="{{url_for('static',filename='img/cosmetica.png')}}">
+			<h2>Extensii gene</h2>
+			<p>Pielea ta vorbește iar noi o ascultăm!</p>
+		</div>
+		<div class="maps"><iframe
+				src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3416.802435043669!2d21.200127676877806!3d45.717590071079236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47455daefdfdf663%3A0x93dcc67ae5dba6b5!2sArtistry%20Salon!5e1!3m2!1sro!2sro!4v1772047786251!5m2!1sro!2sro"
+				width="600" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+				referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+		<div id="rec_box" class="mail_box">
+			<div id="com_1">
+				<img src="{{url_for('static', filename='img/client1.jpg')}}">
+				<h2> Ana-Maria </h2>
+				<p>„Sunt foarte mulțumită de serviciile Artistry Studyo by Alice. Salonul este cochet și atmosfera
+					foarte plăcută. Recomand cu plăcere!”</p>
+			</div>
+			<div id="com_2">
+				<img src="{{url_for('static', filename='img/client2.jpg')}}">
+				<h2>Diana</h2>
+				<p>Mulțumesc Artistry Studyo by Alice pentru felul special în care mă simt la voi. Un ambient care te
+					poartă
+					în timp, în lumea secretă a prințeselor de odinioară, în care se creează moderne frumuseți ale
+					zilelor
+					noastre.” 🙂 </p>
+			</div>
+		</div>
+	</div>
+	<div class="media">
+	</div>
+
+</body>
+<script src="{{url_for('static',filename='js/index.js')}}">
+</script>
+
+</html>

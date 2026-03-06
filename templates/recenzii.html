@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="{{ url_for('static', filename='index_style.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='recenzii.css') }}">
+</head>
+
+<body>
+	<div id="ct-loadding" class="ct-loader style1" style="display: inline-block;">
+		<div class="loading-default"></div>
+	</div>
+	</div>
+	<div id="menu" class="meniu">
+		<button class="selectie">Programari</button>
+		<button class="selectie">Galerie</button>
+		<button style="background-color:purple;" onclick="window.location.href = '/recenzii';"
+			class="selectie">Recenzii</button>
+		<button class="selectie">Contact</button>
+	</div>
+	<button class="suport">
+	</button>
+	<div class="tumnail">
+		<h1>LASA O RECENZIE</h1>
+	</div>
+	<div id="scrisoare">
+		<textarea></textarea>
+		<input placeholder="NUME" class="nume">
+		<div id="a" class="plic">
+			<div style="filter:contrast(110%)" class="lat">
+			</div>
+			<div style="clip-path:polygon(100% 0, 100% 100%, 0% 100%); margin-top: -350px;" class="lat">
+				<img class="menu_icon" src="{{url_for('static',filename='img/ap.png')}}">
+			</div>
+			<div class="spate">
+			</div>
+			<div id="cap" class="cap">
+			</div>
+			<img id="trimis" src="{{url_for('static' , filename='img/sent.gif')}}">
+		</div>
+		<button id="send">TRIMITE</button>
+</body>
+<script src="{{url_for('static',filename='js/recenzii_an.js')}}">
+</script>
+<script src="{{url_for('static',filename='js/index.js')}}"></script>
+
+</html>

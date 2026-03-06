@@ -1,0 +1,21 @@
+.box {
+	background-image: url("./img/Manichiura1.jpeg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	height: 30vh;
+	text-align: center;
+	align-contenit: center;
+	color: white;
+}
+
+.des {
+	margin-left: 5%;
+	margin-right: 5%;
+}
+
+body {
+	background-image: url("./img/bg.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 100vh;
+}
